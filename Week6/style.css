@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #edf3ef; color: #18332a; text-align: center; }
+header, footer { background: #123d32; color: white; padding: 24px; }
+main { max-width: 850px; margin: 30px auto; padding: 0 20px; }
+.card { background: white; padding: 25px; margin: 25px 0; border-radius: 12px; box-shadow: 0 3px 8px #0002; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.card:hover { transform: translateY(-8px) scale(1.02); box-shadow: 0 12px 24px #0004; }
+.animated-ball { width: 100px; height: 100px; margin: 20px auto; border: 5px solid green; border-radius: 50%; display: grid; place-items: center; font-size: 54px; animation: spinColor 3s linear infinite; }
+@keyframes spinColor { 0% { transform: rotate(0deg); border-color: green; } 50% { transform: rotate(180deg); border-color: orange; } 100% { transform: rotate(360deg); border-color: green; } }
+#slideImage { width: 100%; max-width: 680px; height: auto; border-radius: 8px; display: block; margin: auto; }
+button { background: #175c44; color: white; border: 0; padding: 12px 24px; border-radius: 6px; cursor: pointer; }
+button:hover { background: #103d2e; }
+button:focus-visible { outline: 3px solid orange; }
+@media (prefers-reduced-motion: reduce) { .animated-ball { animation: none; } .card { transition: none; } }
